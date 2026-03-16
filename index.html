@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>音樂互動範例 - 入口頁</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(160deg, #0d0d12 0%, #1a1a2e 50%, #0f0f1a 100%);
+      color: #e8e8e8;
+      font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+      line-height: 1.5;
+    }
+    .header {
+      text-align: center;
+      padding: 2.5rem 1rem 2rem;
+    }
+    .header h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .header p {
+      margin: 0;
+      color: #a0a0b0;
+      font-size: 1rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.25rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem 3rem;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 1.25rem 1.25rem 1.5rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      margin-bottom: 0.6rem;
+      background: rgba(255, 255, 255, 0.1);
+      color: #b8b8c8;
+    }
+    .card-tag.入門 { background: rgba(100, 180, 255, 0.2); color: #7ec8ff; }
+    .card-tag.練習 { background: rgba(120, 220, 160, 0.2); color: #8ee4a8; }
+    .card-tag.實戰 { background: rgba(255, 200, 100, 0.2); color: #ffc864; }
+    .card-tag.挑戰 { background: rgba(220, 120, 255, 0.2); color: #d88eff; }
+    .card-tag.Boss { background: rgba(255, 100, 120, 0.2); color: #ff7a8a; }
+    .card h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+    .card p {
+      margin: 0 0 1rem;
+      font-size: 0.9rem;
+      color: #b0b0c0;
+      line-height: 1.5;
+    }
+    .card .btn {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: #7ec8ff;
+      font-weight: 500;
+    }
+    .card:hover .btn {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>音樂互動範例</h1>
+    <p>點擊卡片進入對應互動頁面，體驗聲音視覺化效果</p>
+  </header>
+
+  <main class="cards">
+    <a class="card" href="sound1-1.html">
+      <span class="card-tag 入門">入門</span>
+      <h2>Hello Volume - 聲音視覺化起點</h2>
+      <p>入門：取得音量並顯示數值，點擊播放後即時看音量變化。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound1-2.html">
+      <span class="card-tag 練習">練習</span>
+      <h2>練習一：基礎長條音量表</h2>
+      <p>以長條圖即時顯示音量高低，隨音樂起伏。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound1-3.html">
+      <span class="card-tag 練習">練習</span>
+      <h2>練習二：紅黃綠警示燈音量表</h2>
+      <p>紅、黃、綠三色警示燈依音量區間切換，直覺顯示大小聲。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound1-4.html">
+      <span class="card-tag 練習">練習</span>
+      <h2>練習三：測謊機歷史軌跡圖</h2>
+      <p>音量隨時間繪成軌跡圖，像測謊機的歷史曲線。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound2-1.html">
+      <span class="card-tag 實戰">實戰</span>
+      <h2>會呼吸的發光球體</h2>
+      <p>一顆隨音量大小縮放、發光的球體，像在呼吸。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound2-2.html">
+      <span class="card-tag 實戰">實戰</span>
+      <h2>實戰二：全場閃爍與能量方塊</h2>
+      <p>全畫面隨節奏閃爍，搭配能量方塊視覺。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound3-1.html">
+      <span class="card-tag 實戰">實戰</span>
+      <h2>實戰三：平滑化的能量方塊</h2>
+      <p>平滑化的能量方塊，音量變化更順、不突兀。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound3-2.html">
+      <span class="card-tag 實戰">實戰</span>
+      <h2>實戰四：重低音相機震動</h2>
+      <p>重低音時畫面震動，模擬相機晃動感。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound3-3.html">
+      <span class="card-tag 挑戰">挑戰</span>
+      <h2>挑戰一：深海裡的史萊姆</h2>
+      <p>深海風格、史萊姆狀形體隨聲音變形。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound3-4.html">
+      <span class="card-tag 挑戰">挑戰</span>
+      <h2>挑戰二：瘋狂的霓虹派對</h2>
+      <p>霓虹風格、多色線條或形狀隨音樂跳動。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound3-5.html">
+      <span class="card-tag 挑戰">挑戰</span>
+      <h2>挑戰三：賽博龐克故障藝術</h2>
+      <p>賽博龐克風故障藝術，聲音驅動視覺錯位/閃爍。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound4-1.html">
+      <span class="card-tag 實戰">實戰</span>
+      <h2>實戰五：樂團分工 (FFT)</h2>
+      <p>用 FFT 分離低、中、高頻，像樂團分工般分開視覺化。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound4-2.html">
+      <span class="card-tag 實戰">實戰</span>
+      <h2>實戰六：經典 64 段頻譜圖</h2>
+      <p>經典 64 段頻譜條，橫向或縱向排列。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound5-1.html">
+      <span class="card-tag Boss">Boss</span>
+      <h2>Boss A：環形聲波雷達</h2>
+      <p>環形聲波雷達圖，聲音在圓形上展開。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+    <a class="card" href="sound5-2.html">
+      <span class="card-tag Boss">Boss</span>
+      <h2>Boss B：聲控粒子宇宙</h2>
+      <p>聲控粒子宇宙，粒子隨聲音移動或增生。</p>
+      <span class="btn">進入體驗 →</span>
+    </a>
+  </main>
+</body>
+</html>
